@@ -1,5 +1,6 @@
 **Formação**
 
+Associado a [Azure Geral](https://github.com/Wanderson304/Azure-Geral/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Azure-SDK-for-JavaScript](https://github.com/Wanderson304/Azure-SDK-for-JavaScript/wiki/Forma%C3%A7%C3%A3o) <br>
 Associado a [Azure-SDK-for-Python](https://github.com/Wanderson304/Azure-SDK-for-Python/wiki/Forma%C3%A7%C3%A3o) <br>
 
